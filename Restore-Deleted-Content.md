@@ -1,5 +1,5 @@
 >[!NOTE]
->After 14 days items are removed from your recycling bin forever.
+>You can only restore your own deleted content, to restore something someone else has deleted, please contact **Chris Swart**
 
 # Enabling the Recycle Bin tab
 1. Edit your `Navigation Items` (🖉),
