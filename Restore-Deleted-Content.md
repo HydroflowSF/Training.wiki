@@ -1,0 +1,21 @@
+>[!NOTE]
+>After 14 days items are removed from your recycling bin forever.
+
+# Enabling the Recycle Bin tab
+1. Edit your `Navigation Items` (🖉),
+2. `Add More Items`,
+3. Under `All` search for `Recyle Bin`. If nothing shows, make sure you selected all,
+4. Click on the ➕ sign,
+5. `Recyle Bin` will now be your last tab on the screen.
+![Add tab](https://github.com/HydroflowSF/Training/blob/main/Recyle_1.gif)
+
+# Restoring content
+1. In the **Recyle Bin** find the record you want to recover
+2. Click on the down arrow ⏷,
+3. Click on retore.
+![Choose System](https://github.com/HydroflowSF/Training/blob/main/Recyle_2.gif)
+
+>[!WARNING]
+>After 14 days the recycle bin is emptied and no one can restore the data anymore
+
+<details><summary>More info</summary>None at the moment</details><br>
