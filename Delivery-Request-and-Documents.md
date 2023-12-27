@@ -22,7 +22,7 @@ Delivery requests can be made directly from Youreka whilst on site.
 4. Name the area if needed. If only one system on site, you can skip this.
 5. Choose the `Chemical Name`
 >[!NOTE]
->If you cannot find the chemical you are after, fill in a Word file template instead and contact **Chris Swart** to have the chemical added for next time
+>If you cannot find the chemical you are after, fill in a Word file template instead and <a href="mailto:cswart@hydroflow.com.au?subject=Delivery%20request&body=Pretty%20please%20add%20the%20following%20chemical%20to%20the%20DR">contact Chris Swart</a> to have the chemical added for next time
 6. You have to choose if the chemical is Billable or Non-Billable. If you do not know, contact Admin (SAadmin, VICadmin etc) for a list.
 >[!WARNING]
 >If you do not fill in Billable/Non-Billable, no request will be generated
