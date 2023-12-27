@@ -11,7 +11,7 @@
 1. Weekly services will get 5 visits scheduled, sort them as needed and delete the extra visit if only 4 required that month.
 1. Any jobs moved to the next month will be pushed back to the end of the current month when the next *AutoScheduler* runs.
 
-## Creating new services
+## Creating new Site Visits
 1. To create a new site visit, click on the day, select your calendar and give the `Site Visit` a meaningful name. Fill in the `Site` and yourself as `Owner`.
 1. From here follow the separate guide on scheduling services from scratch //link
 
