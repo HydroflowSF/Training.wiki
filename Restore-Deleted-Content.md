@@ -1,5 +1,5 @@
 >[!NOTE]
->You can only restore your own deleted content, to restore something someone else has deleted, please contact **Chris Swart**
+>You can only restore your own deleted content, to restore something someone else has deleted, please <a href="mailto:cswart@hydroflow.com.au?subject=Oops%20someone%20deleted%20something&body=Pretty%20please%20restore%20the%20following%20jobs%20or%20site%20visits%20">notify Chris Swart</a>
 
 # Enabling the Recycle Bin tab
 1. Edit your `Navigation Items` (🖉),
