@@ -4,7 +4,7 @@ New pages added as I have time, if you have a specific requirement, <a href="mai
 
 ### Scheduling
 * [Calendar](https://github.com/HydroflowSF/Training/wiki/Calendar): General Use, Planning, Creating Site Visits, Place Holders and Colour Coding
-* [Retore Deleted Content](https://github.com/HydroflowSF/Training/wiki/Restore-Deleted-Content): Enabling the recycle bin and how to restore content
+* [Restore Deleted Content](https://github.com/HydroflowSF/Training/wiki/Restore-Deleted-Content): Enabling the recycle bin and how to restore content
 
 ### Youreka
 * [Chemical Requests](https://github.com/HydroflowSF/Training/wiki/Delivery-Request-and-Documents)
