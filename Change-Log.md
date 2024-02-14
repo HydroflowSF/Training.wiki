@@ -1,4 +1,5 @@
 ## February 2024
+* 15th - `Feature` `Requests` Added missing chemicals and equipment
 * 14th - `Feature` `Admin` Added a way to easily move a whole system with services to a new account, only to be used if an account was split up.
 * 14th - `Bugfix` `Reports` Added a 1min delay to report generation to hopefully allow all photos to be attached. Will keep an eye on this to see if it 1) works and 2) breaks anything else.
 
