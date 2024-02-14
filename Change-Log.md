@@ -1,6 +1,6 @@
 ## February 2024
 * 14th - `Feature` `Admin` Added a way to easily move a whole system with services to a new account, only to be used if an account was split up.
-* 14th - 'Bugfix` `Reports` Added a 1min delay to report generation to hopefully allow all photos to be attached. Will keep an eye on this to see if it 1) works and 2) breaks anything else.
+* 14th - `Bugfix` `Reports` Added a 1min delay to report generation to hopefully allow all photos to be attached. Will keep an eye on this to see if it 1) works and 2) breaks anything else.
 
 ## January 2024
 * 22nd - `Bugfix` `Reports` Telephone number on reports was an old number. Fixed that.
