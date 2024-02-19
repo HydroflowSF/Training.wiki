@@ -7,6 +7,7 @@ New pages added as I have time, if you have a specific requirement, <a href="mai
 * [Restore Deleted Content](https://github.com/HydroflowSF/Training/wiki/Restore-Deleted-Content): Enabling the recycle bin and how to restore content
 
 ### Youreka
+* [Set Up](https://github.com/HydroflowSF/Training/wiki/App-Setup#youreka)
 * [Chemical Requests](https://github.com/HydroflowSF/Training/wiki/Delivery-Request-and-Documents)
 
 ### Dive Deeper
