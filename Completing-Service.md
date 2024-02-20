@@ -42,8 +42,8 @@
 
 11. Be very thorough in the general comments. These will be added after the other comments in the printout. Each new line will be printed as it's own bullet point.
 12. Any photos uploaded under Pictures will display on the report, so be careful. Photos taken with Youreka's camera can be renamed.
-<img src="https://github.com/HydroflowSF/Training/assets/98499394/8b0cf132-d6e3-4546-910e-485db9c3d126" height="400">
-<img src="https://github.com/HydroflowSF/Training/assets/98499394/e4a3f2f9-956c-47fb-9d2f-21eb52dc6ec5" height="400">
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/8b0cf132-d6e3-4546-910e-485db9c3d126" height="300">
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/e4a3f2f9-956c-47fb-9d2f-21eb52dc6ec5" height="300">
 
 >[!Note]
 >This is a good place to include any Workorder numbers, NSLOG or any other details the client requested
@@ -51,4 +51,12 @@
 13. Press Submit and you are done.
 >[!Warning]
 >If you do not want to submit yet, click on the `burger menu` and choose `Save and Close`
-<img src="https://github.com/HydroflowSF/Training/assets/98499394/fd3ff73b-d8c5-4d83-84ca-f8fb7fba03e8" height="400">
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/fd3ff73b-d8c5-4d83-84ca-f8fb7fba03e8" height="300">
+
+14. Once all services on the same Site Visit has been submitted, the report will be generated. You have 36 hours to check the report or make any changes before it gets sent out.
+15. In the event that you need to make a change and submit again, please go check the Site Visit on Salesforce and remove the old report by clicking on the report under `Files & Notes`, more options (down arrow) and selecting `Delete`.
+16. Now regenerate the report if needed by clicking on the `Save PDF` button.
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/683af23e-c354-401c-bfba-0f813e022091" height="300">
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/8cb9023e-6748-4a32-acb6-a6dfcd09f392" height="300">
+
+
