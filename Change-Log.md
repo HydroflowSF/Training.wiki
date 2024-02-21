@@ -1,4 +1,5 @@
 ## February 2024
+* 21st - `Feature` `Compliance` Groundwork for Compliance Documents added. Space made for Service Agreements, RMPs, SWMS etc
 * 15th - `Feature` `Admin` New Child Accounts view on Parent Accounts to show all related Child accounts
 * 15th - `Feature` `Requests` Added missing chemicals and equipment
 * 14th - `Feature` `Admin` Added a way to easily move a whole system with services to a new account, only to be used if an account was split up.
