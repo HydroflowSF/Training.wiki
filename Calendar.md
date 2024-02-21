@@ -1,14 +1,11 @@
 ## First Use
 1. On the `CalendarAnything` tab, find and click on `add an existing calendar`
-
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/8f4d14bb-0e8a-49e7-939f-e51c618d4459" height="400">
 
-1. Scroll down to find `My Site Visits` and move it over by selecting it and clicking on the right pointing arrow.
-
+2. Scroll down to find `My Site Visits` and move it over by selecting it and clicking on the right pointing arrow.
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/0c2c7516-1c65-4680-9b27-1c4e7946e2f2" height="200">
 
-1. Now click on `My Site Visits` to activate that calendar.
-
+3. Now click on `My Site Visits` to activate that calendar.
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/74bde31a-0ec6-4c83-8167-f80a4bb65669" height="400">
 
 
