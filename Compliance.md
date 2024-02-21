@@ -1,7 +1,7 @@
 First view is on the `Account` page. Under the `Compliance Tab` we find a list of all `Compliance Documents` for that account.
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/a5996241-daec-41bd-99bb-5f762900994b" height="400">
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/600d7df4-1e73-4722-a150-fcf5d6073bc4" height="400">
---------------
+
 If we go to the `Service Agreement` specifically we can see the details including the document date, expiry date and status. _Here I'll still add fields to show if we are responsible, or only keeping a copy. Also a field to set when you need a reminder._
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/fc790017-8f5a-4774-93fa-32530248c651" height="200">
 The `Files` tab shows the actual file uploaded.
