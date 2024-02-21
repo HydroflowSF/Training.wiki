@@ -24,7 +24,7 @@ Since we just created the record but haven't uploaded the file yet, it's still `
 
 Under `Files & Notes` we can upload the Registration certificate and click the green `Mark Status as Complete` button. I might replace this with a button that will check if everything was filled in later.
 
-<img src="https://github.com/HydroflowSF/Training/assets/98499394/edeceb21-0191-4f84-a56b-5fe340bb612f" height="200">
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/edeceb21-0191-4f84-a56b-5fe340bb612f" height="150">
 
 Since we attached the document to an `Account` and a `System`, we can also look at a specific CT and see all it's document records. For now they are all in one list, but later I'll split them out into a separate list for RMP, Reg, etc.
 
