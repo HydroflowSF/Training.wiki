@@ -3,7 +3,7 @@ Make sure you are on the `Hydro Flow - Service` home page
 
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/b9af0cc8-c35f-414f-bd50-c0902e199f29" height="75">
 
-Go to Test Equipment and `Register New Equipment` or `Transfer to another user`
+Go to `⚙️ - Test Equipment` and `Register New Equipment` or `Transfer to another user`
 
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/6931ff23-6609-4ef8-9f7a-22f94210a23b" height="200">
 
