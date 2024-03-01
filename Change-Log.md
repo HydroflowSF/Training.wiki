@@ -1,4 +1,10 @@
+## March 2024
+* 1st - `Feature` `Test Equipment` Added a feature to assign test equipment to a user, and they can log calibrations from the home page. Jake Elliot is assisting in tests.
+
 ## February 2024
+* 29th - `Feature` `User` New and improved signatures created with Michaal's assistance. Spot made on Salesforce where each user can copy and paste their personnalised signatures.
+* 28th - `Bugfix` `HydroNex` Fixed issue where external users could see all reports related to them, but could not download.
+* 27th - `Feature` `HydroNex` Portal pushed to production for testing.
 * 22nd - `Feature` `Admin` Added SiteID field for VIC and NSW Site ID's
 * 21st - `Feature` `Requests` Added a logging feature to see if and when Chem Requests were emailed out and to whom.
 * 21st - `Feature` `Compliance` Groundwork for Compliance Documents added. Space made for Service Agreements, RMPs, SWMS etc
