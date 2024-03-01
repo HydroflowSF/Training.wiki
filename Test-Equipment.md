@@ -19,4 +19,4 @@ Transferring to another user involves selecting the correct equipment from the l
 
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/3b69134a-0d9a-4f97-b2b9-92ab0817ddcc" height="200">
 
-After this, you can head over to do the first calibration
+After this, you can head over to do the [first calibration](https://github.com/HydroflowSF/Training/wiki/Calibrating-Equipment).
