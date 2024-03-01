@@ -1,5 +1,11 @@
 Your email signature is automatically generated in Salesforce. Here is how to copy it to Outlook:
 
+* [Outlook Web](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-web)
+* [Outlook New on Windows](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-new-on-windows)
+* [Outlook on iPhone & Android](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-on-iphone--android)
+* [Apple Mail](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-web)
+
+
 Click on your Profile photo, then on your name
 
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/26b406ba-4a07-499e-abac-42bb5b4268ae" height="300">
@@ -30,10 +36,41 @@ Paste the copied full signature into your new signature and set that the default
 
 Copy and paste the signatures for replies in the same manner from the `📨 - Signature Reply` tab in Salesforce and set as default `For Replies/Forwards`
 
-## Outlook New
+## Outlook New on Windows
 In Outlook go to `⚙️` > `Accounts` > `Signatures`. Here you can edit a current signature or create a new one.
 Paste the copied full signature into your new signature and set that the default `For New Messages`. Click `Save`
 
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/e51948d3-1a7c-4fef-a7b7-b24ea75455f0" height="600">
 
 Copy and paste the signatures for replies in the same manner from the `📨 - Signature Reply` tab in Salesforce and set as default `For Replies/Forwards`
+
+## Outlook on iPhone & Android
+>[!WARNING]
+>Do NOT copy and paste your signature out of an email, that wreaks all kinds havoc
+
+On the Salesforce app go to your profile photo left top and then `Profile`
+
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/d09fd0fa-3526-4ecd-a4ab-6861b43f35e4" height="150">
+
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/3eb78a08-9d4b-4abf-97cb-8f490b7c0642" height="250">
+
+On this page Edits can be made if needed. 
+
+Find below then the `📧 - Signature Full` or `📨 - Signature Reply` tabs. Copy the contents.
+
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/0b4add89-bb88-4a8e-96c6-9d670c6febf1" height="200">
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/4f717343-2442-4481-a04e-e0fb0422aa90" height="200">
+
+In the Outlook app, press on your profile picture then the `⚙️` button
+
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/ea8a8f82-3390-4027-ad74-b9ea4aba68e7" height="100">
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/ccb6b9ad-4cf6-4718-a234-2cb65f056018" height="300">
+
+Scroll down to Signature and paste your Signature of choice.
+>[!NOTE]
+>Sometimes you might have to add a space (empty line) prior to the signature to display correctly
+
+
+
+
+
