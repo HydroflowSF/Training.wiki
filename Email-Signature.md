@@ -16,14 +16,24 @@ Here I'll add B.Eng Chem as my post nominals. Do not use brackets, as they will 
 
 ![image](https://github.com/HydroflowSF/Training/assets/98499394/d9c2af38-e192-44c7-ba48-4bffd5e4a25f)
 
-Back on your profile page go to `Signature Full`, click on your name where underlined in red, press ctrl+a to select the entire signature and ctrl+c to copy it.
+Back on your profile page go to `📧 - Signature Full`, click on your name where underlined in red, press ctrl+a to select the entire signature and ctrl+c to copy it.
 
 ![image](https://github.com/HydroflowSF/Training/assets/98499394/871a22bd-1d18-4622-b2c0-3ef4776084c2)
 
 Different email clients follow below:
+
 ## Outlook Web
 Go to https://outlook.office.com/ > `settings (gear icon)` > `Mail` > `Compose and reply`. Here you can edit a current signature or create a new one.
-Paste the copied full signature into your new signature and set that the default for `For New Messages`. Click `Save`
+Paste the copied full signature into your new signature and set that the default `For New Messages`. Click `Save`
 
 ![image](https://github.com/HydroflowSF/Training/assets/98499394/3cf72085-d904-4a99-b7b1-538b1a6b8c96)
 
+Copy and paste the signatures for replies in the same manner from the `📨 - Signature Reply` tab in Salesforce and set as default `For Replies/Forwards`
+
+## Outlook New
+In Outlook go to `settings (gear icon)` > `Accounts` > `Signatures`. Here you can edit a current signature or create a new one.
+Paste the copied full signature into your new signature and set that the default `For New Messages`. Click `Save`
+
+![image](https://github.com/HydroflowSF/Training/assets/98499394/e51948d3-1a7c-4fef-a7b7-b24ea75455f0)
+
+Copy and paste the signatures for replies in the same manner from the `📨 - Signature Reply` tab in Salesforce and set as default `For Replies/Forwards`
