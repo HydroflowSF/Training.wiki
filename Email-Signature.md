@@ -1,7 +1,6 @@
 Your email signature is automatically generated in Salesforce. Here is how to copy it to Outlook:
 
-* [Outlook Web](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-web)
-* [Outlook New on Windows](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-new-on-windows)
+For mobile instructions, go to these links. Otherwise continue reading
 * [Outlook on iPhone & Android](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-on-iphone--android)
 * [Apple Mail](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-web)
 
@@ -26,11 +25,22 @@ Back on your profile page go to `📧 - Signature Full`, click on your name wher
 
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/871a22bd-1d18-4622-b2c0-3ef4776084c2" height="200">
 
-Different email clients follow below:
+Now choose your email client below:
+* [Outlook 2016](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-2016) <-- Most used
+* [Outlook Web](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-web)
+* [Outlook New on Windows](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-new-on-windows)
+
+## Outlook 2016
+In Outlook, go to `File` > `Options` > `Mail` > `Signatures`
+
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/fc571cfc-9193-465d-a59a-2aa2c03c7023" height="450">
+
+Create a new signature and paste the copied full signature into it, now set that the default `For New Messages`. Click `Save`
+Copy and paste the signatures for replies in the same manner from the `📨 - Signature Reply` tab in Salesforce and set as default `For Replies/Forwards`
 
 ## Outlook Web
 Go to https://outlook.office.com/ > `⚙️` > `Mail` > `Compose and reply`. Here you can edit a current signature or create a new one.
-Paste the copied full signature into your new signature and set that the default `For New Messages`. Click `Save`
+Create a new signature and paste the copied full signature into it, now set that the default `For New Messages`. Click `Save`
 
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/3cf72085-d904-4a99-b7b1-538b1a6b8c96" height="450">
 
