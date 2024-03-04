@@ -1,4 +1,7 @@
 ## March 2024
+* 4th - `Bugfix` `Reports` Managed to fix a bug that would duplicate some reports when saved twice.
+* 4th - `Improvement` `Reports` Improved the report generation code to be more compliant.
+* 1st - `Feature` `Signatures` Added our new Email signatures onto Salesforce where users can copy and paste it to their emails to ensure it stays standardised.
 * 1st - `Feature` `Test Equipment` Added a feature to assign test equipment to a user, and they can log calibrations from the home page. Jake Elliot is assisting in tests.
 
 ## February 2024
