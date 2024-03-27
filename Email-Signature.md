@@ -2,7 +2,7 @@ Your email signature is automatically generated in Salesforce. Here is how to co
 
 For mobile instructions, go to these links. Otherwise continue reading
 * [Outlook on iPhone & Android](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-on-iphone--android)
-* [Apple Mail](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-web)
+* [Apple Mail](https://github.com/HydroflowSF/Training/wiki/Email-Signature#Apple-Mail)
 
 
 Click on your Profile photo, then on your name
