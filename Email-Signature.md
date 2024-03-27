@@ -80,6 +80,31 @@ Scroll down to Signature and paste your Signature of choice.
 >[!NOTE]
 >Sometimes you might have to add a space (empty line) prior to the signature to display correctly
 
+## Apple Mail
+>[!WARNING]
+>Do NOT copy and paste your signature out of an email, that wreaks all kinds havoc
+
+On the Salesforce app go to your profile photo left top and then `Profile`
+
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/d09fd0fa-3526-4ecd-a4ab-6861b43f35e4" height="150">
+
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/3eb78a08-9d4b-4abf-97cb-8f490b7c0642" height="250">
+
+On this page Edits can be made if needed. 
+
+Find below then the `📧 - Signature Full` or `📨 - Signature Reply` tabs. Copy the contents.
+
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/0b4add89-bb88-4a8e-96c6-9d670c6febf1" height="200">
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/4f717343-2442-4481-a04e-e0fb0422aa90" height="200">
+
+Go to the `Settings` app on your phone, scroll down to `Mail` and close to the bottom you'll find `Signature`.
+
+Open to `Signature` and paste your Signature of choice.
+
+You might have to clean it up a bit by adding spaces. Apple Mail doesn't sizing options. Rather use Outlook if you send mail from your phone frequently.
+
+>[!NOTE]
+>Sometimes you might have to add a space (empty line) prior to the signature to display correctly
 
 
 
