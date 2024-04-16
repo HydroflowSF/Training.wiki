@@ -1,24 +1,34 @@
+## April 2024
+* 17<sup>th</sup> - `Improvement` `Reports` Improved the email body with text supplied by Michaal when reports are being sent out.
+* 17<sup>th</sup> - `Bugfix` `Signatures` Corrected 1300 telephone number typo in signatures and notified whole company.
+* 12<sup>th</sup> - `Review` `HydroNex` Portal sent for first review.
+* 9<sup>th</sup> - `Feature` `Reports` Added more properties to Treated Water forms on request.
+* 2<sup>nd</sup> - `Feature` `Hygiene` Report for Hygiene validation created and in Alpha state, form not yet ready.
+
 ## March 2024
-* 4th - `Bugfix` `Reports` Managed to fix a bug that would duplicate some reports when saved twice.
-* 4th - `Improvement` `Reports` Improved the report generation code to be more compliant.
-* 1st - `Feature` `Signatures` Added our new Email signatures onto Salesforce where users can copy and paste it to their emails to ensure it stays standardised.
-* 1st - `Feature` `Test Equipment` Added a feature to assign test equipment to a user, and they can log calibrations from the home page. Jake Elliot is assisting in tests.
+* 26<sup>th</sup> - `Known Bug` Some reports are still being produced twice. At the moment the code notifies me and I go clear them out as soon as I can.
+* 22<sup>nd</sup> - `Bugfix` `Requests` Worked on making the requesting code more reliable.
+* 21<sup>st</sup> - `Improvement` `Requests` Started sending chemical requests to the requestor too as proof. 
+* ~~4<sup>th</sup> - `Bugfix` `Reports` Managed to fix a bug that would duplicate some reports when saved twice.~~
+* 4<sup>th</sup> - `Improvement` `Reports` Improved the report generation code to be more compliant.
+* 1<sup>st</sup> - `Feature` `Signatures` Added our new Email signatures onto Salesforce where users can copy and paste it to their emails to ensure it stays standardised.
+* 1<sup>st</sup> - `Feature` `Test Equipment` Added a feature to assign test equipment to a user, and they can log calibrations from the home page. Jake Elliot is assisting in tests.
 
 ## February 2024
-* 29th - `Feature` `User` New and improved signatures created with Michaal's assistance. Spot made on Salesforce where each user can copy and paste their personnalised signatures.
-* 28th - `Bugfix` `HydroNex` Fixed issue where external users could see all reports related to them, but could not download.
-* 27th - `Feature` `HydroNex` Portal pushed to production for testing.
-* 22nd - `Feature` `Admin` Added SiteID field for VIC and NSW Site ID's
-* 21st - `Feature` `Requests` Added a logging feature to see if and when Chem Requests were emailed out and to whom.
-* 21st - `Feature` `Compliance` Groundwork for Compliance Documents added. Space made for Service Agreements, RMPs, SWMS etc
-* 15th - `Feature` `Admin` New Child Accounts view on Parent Accounts to show all related Child accounts
-* 15th - `Feature` `Requests` Added missing chemicals and equipment
-* 14th - `Feature` `Admin` Added a way to easily move a whole system with services to a new account, only to be used if an account was split up.
-* 14th - `Bugfix` `Reports` Added a 1min delay to report generation to hopefully allow all photos to be attached. Will keep an eye on this to see if it 1) works and 2) breaks anything else.
+* 29<sup>th</sup> - `Feature` `User` New and improved signatures created with Michaal's assistance. Spot made on Salesforce where each user can copy and paste their personnalised signatures.
+* 28<sup>th</sup> - `Bugfix` `HydroNex` Fixed issue where external users could see all reports related to them, but could not download.
+* 27<sup>th</sup> - `Feature` `HydroNex` Portal pushed to production for testing.
+* 22<sup>nd</sup> - `Feature` `Admin` Added SiteID field for VIC and NSW Site ID's
+* 21<sup>st</sup> - `Feature` `Requests` Added a logging feature to see if and when Chem Requests were emailed out and to whom.
+* 21<sup>st</sup> - `Feature` `Compliance` Groundwork for Compliance Documents added. Space made for Service Agreements, RMPs, SWMS etc
+* 15<sup>th</sup> - `Feature` `Admin` New Child Accounts view on Parent Accounts to show all related Child accounts
+* 15<sup>th</sup> - `Feature` `Requests` Added missing chemicals and equipment
+* 14<sup>th</sup> - `Feature` `Admin` Added a way to easily move a whole system with services to a new account, only to be used if an account was split up.
+* 14<sup>th</sup> - `Bugfix` `Reports` Added a 1min delay to report generation to hopefully allow all photos to be attached. Will keep an eye on this to see if it 1) works and 2) breaks anything else.
 
 ## January 2024
-* 22nd - `Bugfix` `Reports` Telephone number on reports was an old number. Fixed that.
-* 19th - `Feature` `Cleans` Cleans reports now indicate if it is a standard, super or start up clean. Youreka already contained this question previously.
-* 16th - `Bugfix` `Requests` Chemical Requests would resend if site visit details changed after submitted. Fixed by only sending after first submit. Subsequent submits will not resend for now.
-* 15th - `Feature` `Quotes` Added ReserveQuote to home page to reserve a Quote Number, and UploadQuote to upload quote PDF to a reserved number. Still need to provide training for that.
-* 8th - `Bugfix` `Reports` Fixed system sorting on reports causing some properties to show under the wrong system column.
+* 22<sup>nd</sup> - `Bugfix` `Reports` Telephone number on reports was an old number. Fixed that.
+* 19<sup>th</sup> - `Feature` `Cleans` Cleans reports now indicate if it is a standard, super or start up clean. Youreka already contained this question previously.
+* 16<sup>th</sup> - `Bugfix` `Requests` Chemical Requests would resend if site visit details changed after submitted. Fixed by only sending after first submit. Subsequent submits will not resend for now.
+* 15<sup>th</sup> - `Feature` `Quotes` Added ReserveQuote to home page to reserve a Quote Number, and UploadQuote to upload quote PDF to a reserved number. Still need to provide training for that.
+* 8<sup>th</sup> - `Bugfix` `Reports` Fixed system sorting on reports causing some properties to show under the wrong system column.
