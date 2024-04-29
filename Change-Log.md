@@ -1,4 +1,5 @@
 ## April 2024
+* 29<sub>th</sup> - `Feature` `Schedule` New AutoScheduler works on batches to cut down time used. Better and faster scheduling.
 * 17<sup>th</sup> - `Improvement` `Reports` Improved the email body with text supplied by Michaal when reports are being sent out.
 * 17<sup>th</sup> - `Bugfix` `Signatures` Corrected 1300 telephone number typo in signatures and notified whole company.
 * 12<sup>th</sup> - `Review` `HydroNex` Portal sent for first review.
