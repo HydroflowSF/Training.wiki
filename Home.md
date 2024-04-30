@@ -15,6 +15,7 @@ New pages added as I have time, if you have a specific requirement, <a href="mai
 * [Set Up](https://github.com/HydroflowSF/Training/wiki/App-Setup#youreka): Downloading and setting up Youreka
 * [Chemical Requests](https://github.com/HydroflowSF/Training/wiki/Delivery-Request-and-Documents): How to fill in Delivery Requests on Youreka
 * [Completing Services](https://github.com/HydroflowSF/Training/wiki/Completing-Service): Completing a service on Youreka
+* [Upload Report](https://github.com/HydroflowSF/Training/wiki/Upload-Report): Uploading manual reports
 
 ### Dive Deeper
 * [System Charts](https://github.com/HydroflowSF/Training/wiki/System-Charts)
