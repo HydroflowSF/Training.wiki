@@ -1,3 +1,9 @@
+## May 2024
+* 3<sup>rd</sup> - `Feature` `Checks` Automated a lot of the integrity checks I run frequently to run daily, hopefully that will catch issues earlier. Checks done daily: 
+> * Checking for 13 byte corrupted PDF's 
+> * Checking Chemical Delivery Requests / Dockets that was not sent out 
+> * Check for reports not generated but in the queue
+
 ## April 2024
 * 29<sup>th</sup> - `Feature` `Schedule` New AutoScheduler works on batches to cut down time used. Better and faster scheduling.
 * 17<sup>th</sup> - `Improvement` `Reports` Improved the email body with text supplied by Michaal when reports are being sent out.
