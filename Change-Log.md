@@ -1,4 +1,7 @@
+## June 2024
+* 3<sup>rd</sup> - `Feature` `Hygiene` Forms for Hygiene created, ready for Beta testing
 ## May 2024
+* 30<sup>th</sup> - `Feature` `Special Form` Special form completed including a scheduled job to check when everything is ready to complete form
 * 3<sup>rd</sup> - `Feature` `Checks` Automated a lot of the integrity checks I run frequently to run daily, hopefully that will catch issues earlier. Checks done daily: 
 > * Checking for 13 byte corrupted PDF's 
 > * Checking Chemical Delivery Requests / Dockets that was not sent out 
