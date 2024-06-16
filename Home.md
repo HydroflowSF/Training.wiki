@@ -6,6 +6,7 @@ New pages added as I have time, if you have a specific requirement, <a href="mai
 * [Calendar Setup](https://github.com/HydroflowSF/Training/wiki/Calendar#first-use)
 * [Youreka](https://github.com/HydroflowSF/Training/wiki/App-Setup#youreka)
 * [Email Signatures](https://github.com/HydroflowSF/Training/wiki/Email-Signature)
+* [Microsoft Authenticator](https://github.com/HydroflowSF/Training/wiki/Microsoft-Authenticator)
 
 ### Scheduling
 * [Calendar](https://github.com/HydroflowSF/Training/wiki/Calendar): General Use, Planning, Creating Site Visits, Place Holders and Colour Coding
