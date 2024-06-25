@@ -1,25 +1,25 @@
 ## June 2024
-* 3<sup>rd</sup> - `Feature` `Hygiene` Forms for Hygiene created, ready for Beta testing
+* 3<sup>rd</sup> - <img src = "https://img.shields.io/badge/Feature-Hygiene-brightgreen?style=plastic"/> Forms for Hygiene created, ready for Beta testing
 ## May 2024
-* 30<sup>th</sup> - `Feature` `Special Form` Special form completed including a scheduled job to check when everything is ready to complete form
-* 3<sup>rd</sup> - `Feature` `Checks` Automated a lot of the integrity checks I run frequently to run daily, hopefully that will catch issues earlier. Checks done daily: 
+* 30<sup>th</sup> - <img src = "https://img.shields.io/badge/Feature-Form_3-brightgreen?style=plastic"/> Special form completed including a scheduled job to check when everything is ready to complete form
+* 3<sup>rd</sup> - <img src = "https://img.shields.io/badge/Feature-Checks-brightgreen?style=plastic"/> Automated a lot of the integrity checks I run frequently to run daily, hopefully that will catch issues earlier. Checks done daily: 
 > * Checking for 13 byte corrupted PDF's 
 > * Checking Chemical Delivery Requests / Dockets that was not sent out 
 > * Check for reports not generated but in the queue
 
 ## April 2024
-* 29<sup>th</sup> - `Feature` `Schedule` New AutoScheduler works on batches to cut down time used. Better and faster scheduling.
+* 29<sup>th</sup> - <img src = "https://img.shields.io/badge/Feature-Schedule-brightgreen?style=plastic"/> New AutoScheduler works on batches to cut down time used. Better and faster scheduling.
 * 17<sup>th</sup> - `Improvement` `Reports` Improved the email body with text supplied by Michaal when reports are being sent out.
-* 17<sup>th</sup> - `Bugfix` `Signatures` Corrected 1300 telephone number typo in signatures and notified whole company.
+* 17<sup>th</sup> - <img src = "https://img.shields.io/badge/Bugfix-Signatures-purple?style=plastic"/> Corrected 1300 telephone number typo in signatures and notified whole company.
 * 12<sup>th</sup> - `Review` `HydroNex` Portal sent for first review.
-* 9<sup>th</sup> - `Feature` `Reports` Added more properties to Treated Water forms on request.
-* 2<sup>nd</sup> - `Feature` `Hygiene` Report for Hygiene validation created and in Alpha state, form not yet ready.
+* 9<sup>th</sup> - <img src = "https://img.shields.io/badge/Feature-Reports-brightgreen?style=plastic"/> Added more properties to Treated Water forms on request.
+* 2<sup>nd</sup> - <img src = "https://img.shields.io/badge/Feature-Hygiene-brightgreen?style=plastic"/> Report for Hygiene validation created and in Alpha state, form not yet ready.
 
 ## March 2024
-* 26<sup>th</sup> - `Known Bug` Some reports are still being produced twice. At the moment the code notifies me and I go clear them out as soon as I can.
-* 22<sup>nd</sup> - `Bugfix` `Requests` Worked on making the requesting code more reliable.
+* 26<sup>th</sup> - <img src = "https://img.shields.io/badge/Known_Bug-Reports-red?style=plastic"/> Some reports are still being produced twice. At the moment the code notifies me and I go clear them out as soon as I can.
+* 22<sup>nd</sup> - <img src = "https://img.shields.io/badge/Bugfix-Requests-purple?style=plastic"/> Worked on making the requesting code more reliable.
 * 21<sup>st</sup> - `Improvement` `Requests` Started sending chemical requests to the requestor too as proof. 
-* ~~4<sup>th</sup> - `Bugfix` `Reports` Managed to fix a bug that would duplicate some reports when saved twice.~~
+* ~~4<sup>th</sup> - <img src = "https://img.shields.io/badge/Bugfix-Reports-purple?style=plastic"/> Managed to fix a bug that would duplicate some reports when saved twice.~~
 * 4<sup>th</sup> - `Improvement` `Reports` Improved the report generation code to be more compliant.
 * 1<sup>st</sup> - `Feature` `Signatures` Added our new Email signatures onto Salesforce where users can copy and paste it to their emails to ensure it stays standardised.
 * 1<sup>st</sup> - `Feature` `Test Equipment` Added a feature to assign test equipment to a user, and they can log calibrations from the home page. Jake Elliot is assisting in tests.
