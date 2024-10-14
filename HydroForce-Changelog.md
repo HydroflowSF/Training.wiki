@@ -1,0 +1,104 @@
+## <img src = "https://img.shields.io/badge/v0.2.05-15 October 2024-brightgreen?style=plastic"/>
+* Introduced better versioning to test updates before release.
+* `CT Service`, `CT Inspection` and `Closed Loops` are working well. `Boilers` still need testing, sometimes the data dissapears and I don't know why yet.
+* Version number at the top of the screen (v0.2.05) will stay the same until a new version goes out on TestFlight. Added a rev number that will increment with each small update I push through, so if you have any issues with the app, please let me know which rev version displays.
+* Removed Update button as it's been pretty useless, the app updates automatically when it feels like it.
+* Water meter readings difference should be rounded to two decimals now.
+
+* The following changes were made to CT Serv only, but will be rolled out to other forms too soon:
+  * CTS/UID numbers and labcode displayed at top of CT Serv form.
+  * Added setpoints and limits to the Settings dropdown area. Formatting will be improved.
+  
+* Coupons >50% >50% was fixed to have <50% and >50%. If it's exactly 50%, measure again :P
+* Coupons also got some icons just to make it more visual
+* Each form will need to be marked completed when done with it
+* Data will sync to Salesforce when it can, but to make sure it happens, `Sync Up` once done and everything marked completed.
+* If you do not mark all as `Completed`, the report will not send.
+* The Green Tick mark does nothing at the moment, but maybe I can make that mark everything as completed and sync up? Opinions on that? Does it need to ask for confirmation so you don't hit it accidentally?
+* Out of limits text won't pop up a warning anymore, will later be replaced with a comment reminder.
+* Added whitespace at the bottom so you can scroll down to the bottom with the keyboard open on iOS. Only tested on one device, let me know if you need a little bit more space.
+* Removed a bug where removing `Other tests` would crash the app.
+* Introduced a bug where opening `Coupons` crashes the app... Will get on to that in rev 2
+
+Up Next:
+* HHW & CHW displays separately, will try to merge them into one list
+* Add settings to all other forms
+* Create forms for Disinfections and Cleans
+* Create form for coupons
+
+***
+
+## <img src = "https://img.shields.io/badge/v0.2.03-10 October 2024-blue?style=plastic"/> <img src = "https://img.shields.io/badge/v0.2.04-10 October 2024-blue?style=plastic"/>
+Bad update, disregard
+
+***
+
+## <img src = "https://img.shields.io/badge/v0.2.01-11 September 2024-blue?style=plastic"/> <img src = "https://img.shields.io/badge/v0.2.02-11 September 2024-blue?style=plastic"/>
+
+* Cooling Tower Services work without issue now. You are welcome to continue using the app for them or revert to Youreka for now, I’ll leave that up to you. No need to notify me if you have done a CT Service (Inspections we need to test still)
+* We need to do more testing on Boilers and Closed Loops to know if they are working too. If interested, let me know then I can set up makeup and condensate jobs for you.
+* FAO and Temperature shouldn’t disappear anymore. Thanx Lewis and Brad for finding that oddity.
+* If your app crashes when going to Site Visits, make sure you have site visits scheduled.
+* Data is synced online now each time you press back out of a service type. 
+* Data is saved on your phone now each time you go to a new field.
+* Let me know if the saving/syncing is slowing the app down, especially when done somewhere with poor signal.
+* Please let me know if you have done a Boiler, Closed Loop or Chemical Request.
+
+***
+
+## <img src = "https://img.shields.io/badge/v1-29 August 2024-blue?style=plastic"/>
+The new Youreka replacement app is mostly ready for Beta testing, and I would appreciate a few tests throughout September. If you know of anyone else that would like to try it too, they are welcome to send me an email.
+ 
+Those with Apple Accounts would have received a request to join TestFlight, which is Apple’s way of Beta testing apps. Once you accept, I can add you to the Beta distribution list. 
+Those on Android, the newest version is [here](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
+ 
+Both versions: After you installed it, open it, wait a few seconds and force close it. Repeat once. This forces the latest update to be applied (Check for Update button doesn’t always work).
+ 
+It is a Beta version (so Beta, it still says Alpha 😃), so I expect some errors still, but in essence the following works:
+* CT Services
+* CT Inspections
+* Boilers (makeup and condensate testing can be added on request for September)
+* Closed Loop (makeup testing can be added on request for September)
+* Treated Water (fountains, pools etc)
+* Chemical Request
+* Error reporting (more on this below)
+ 
+We still need Youreka for:
+* Delivery Dockets
+* Cooling Tower Cleans
+ 
+Look out for:
+* At the bottom of each service/inspection you have to click on “Mark Completed” when you are done with a report, syncing alone will not mark it as completed. 
+* At the top of the Services page is a button named “Send Online” which will sync your data to Salesforce. The checkmark at the bottom is still in progress, might or might not work.
+* If you close (or crash) the app it should keep your data, but if you don’t have internet connection when you open it again, it loses data. I’m working on a solution.
+* If you refresh data before you submit it online, you will lose your data. This will be fixed later, but at the moment I still need refresh and submit to be two different things.
+* Your chemicals might be wrong, check and let me know, I’ll try to fix them asap as I get requests.
+ 
+Error Reporting
+* If the app crashes or something unexpected happens I will get a report with some details, but the details are very limited, so if it causes issues for you, please let me know what happened.
+* If something happens and the app doesn’t give you an error but you think it did it wrong, please let me know, I can adjust if needed or we can discuss what’s the best path forward.
+ 
+Try it out and let me know if you’re having issues. Also let me know if a current Youreka feature is missing. I’m focussing on getting the current features implemented first before branching out to add all the new and exciting ones.
+ 
+Next on the TODO list for September/October
+* Finish chemical implementation in report,
+* Adding make-up as a separate ‘system’ so you have a spot to save all your make-up data,
+* Add new comment fields to report,
+* Ensure Recommendations carry over from month to month,
+* Create a chemical request form.
+* Create Site Visits on the go.
+ 
+Once this works:
+* Create forms for:
+  * Boilers
+  * Closed Loops
+  * Treated Water
+  * Cleans
+* At this point we can stop using Youreka (I’m aiming to have most of October done on HydroForce and have the app officially used from November…. Hopefully)
+ 
+Much, Much later
+* Quotes
+* Modular trade waste
+* World domination
+* Other 
+ 
