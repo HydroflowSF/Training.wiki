@@ -1,3 +1,7 @@
+[iOS Version](https://beta.itunes.apple.com/v1/app/6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
+
+***
+
 ## <img src = "https://img.shields.io/badge/v0.2.05-15 October 2024-brightgreen?style=plastic"/>
 * Introduced better versioning to test updates before release.
 * `CT Service`, `CT Inspection` and `Closed Loops` are working well. `Boilers` still need testing, sometimes the data dissapears and I don't know why yet.
