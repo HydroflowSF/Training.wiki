@@ -2,7 +2,7 @@ Your email signature is automatically generated in Salesforce. Here is how to co
 
 For mobile instructions, go to these links. Otherwise continue reading
 * [Outlook on iPhone & Android](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-on-iphone--android)
-* [Apple Mail](https://github.com/HydroflowSF/Training/wiki/Email-Signature#Apple-Mail)
+* [Apple Mail](https://github.com/HydroflowSF/Training/wiki/Email-Signature#Apple-Mail) NOT RECOMMENDED
 
 
 Click on your Profile photo, then on your name
@@ -81,6 +81,9 @@ Scroll down to Signature and paste your Signature of choice.
 >Sometimes you might have to add a space (empty line) prior to the signature to display correctly
 
 ## Apple Mail
+>[!IMPORTANT]
+>Apple Mail not only breaks your signature, but also breaks other people's signatures when you reply to them, switch over to Outlook instead
+
 >[!WARNING]
 >Do NOT copy and paste your signature out of an email, that wreaks all kinds havoc
 
