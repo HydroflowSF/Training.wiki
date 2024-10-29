@@ -4,26 +4,14 @@ For mobile instructions, go to these links. Otherwise continue reading
 * [Outlook on iPhone & Android](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-on-iphone--android)
 * [Apple Mail](https://github.com/HydroflowSF/Training/wiki/Email-Signature#Apple-Mail) NOT RECOMMENDED
 
+Go to your profile page:
+[Profile Page](https://hydroflow.lightning.force.com/_ui/core/userprofile/UserProfilePage)
 
-Click on your Profile photo, then on your name
+If you need to update your details, instructions here: [Edit your details](https://github.com/HydroflowSF/Training/wiki/Email-Signature#Edit-your-details)
 
-<img src="https://github.com/HydroflowSF/Training/assets/98499394/26b406ba-4a07-499e-abac-42bb5b4268ae" height="300">
+Go to `📧 - Signature Full`, click on the blue `Copy Signature` button
 
-On the `Details` page, ensure your details are correct. In this example, I'll edit my Post Nominals
-
-<img src="https://github.com/HydroflowSF/Training/assets/98499394/40a6808d-b834-4ba7-9f16-971606456329" height="200">
-
-On the right hand side of ther page, click on `Edit`
-
-<img src="https://github.com/HydroflowSF/Training/assets/98499394/dc79f756-5758-4179-bae6-7101a6acc2e1" height="35">
-
-Here I'll add B.Eng Chem as my post nominals. Do not use brackets, as they will be added automatically. Save when done.
-
-<img src="https://github.com/HydroflowSF/Training/assets/98499394/d9c2af38-e192-44c7-ba48-4bffd5e4a25f" height="200">
-
-Back on your profile page go to `📧 - Signature Full`, click on your name where underlined in red, press ctrl+a to select the entire signature and ctrl+c to copy it.
-
-<img src="https://github.com/HydroflowSF/Training/assets/98499394/871a22bd-1d18-4622-b2c0-3ef4776084c2" height="200">
+<img src="https://github.com/user-attachments/assets/e9c8cd2b-9fd3-4d48-87fa-6b7a0f67e106" height="300">
 
 Now choose your email client below:
 * [Outlook 2016](https://github.com/HydroflowSF/Training/wiki/Email-Signature#outlook-2016) <-- Most used
@@ -59,6 +47,7 @@ Copy and paste the signatures for replies in the same manner from the `📨 - Si
 >Do NOT copy and paste your signature out of an email, that wreaks all kinds havoc
 
 On the Salesforce app go to your profile photo left top and then `Profile`
+Or in a browser go to your [Profile Page](https://hydroflow.lightning.force.com/_ui/core/userprofile/UserProfilePage) 
 
 <img src="https://github.com/HydroflowSF/Training/assets/98499394/d09fd0fa-3526-4ecd-a4ab-6861b43f35e4" height="150">
 
@@ -109,6 +98,16 @@ You might have to clean it up a bit by adding spaces. Apple Mail doesn't sizing 
 >[!NOTE]
 >Sometimes you might have to add a space (empty line) prior to the signature to display correctly
 
+## Edit your details
+On the `Details` page, ensure your details are correct. In this example, I'll edit my Post Nominals
 
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/40a6808d-b834-4ba7-9f16-971606456329" height="200">
 
+On the right hand side of ther page, click on `Edit`
+
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/dc79f756-5758-4179-bae6-7101a6acc2e1" height="35">
+
+Here I'll add B.Eng Chem as my post nominals. Do not use brackets, as they will be added automatically. Save when done.
+
+<img src="https://github.com/HydroflowSF/Training/assets/98499394/d9c2af38-e192-44c7-ba48-4bffd5e4a25f" height="200">
 
