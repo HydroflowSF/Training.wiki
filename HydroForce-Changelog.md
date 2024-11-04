@@ -1,8 +1,25 @@
 [iOS Version](https://beta.itunes.apple.com/v1/app/6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
+## <img src = "https://img.shields.io/badge/v0.3.00-1 November 2024-brightgreen?style=plastic"/>
+* Fixed boilers and general inhibitor data dissapearing act.
+* Green tick button now marks all jobs on that site as completed and submits it. Confirmation is asked.
+* Set point settings rolled out to all other forms
+* Disinfections, Cleans and Coupons also got forms made now, will need to be tested
+* All services now also include a photos section. Taken photos will not display there yet (work in progress) and might not appear on report yet (another WIP).
+* Minor fix: Dropdown menu icons displayed all over the place and sometimes had errors, fixed them. (rev 2+)
+* Authentication should refresh now (rev 2+) after 2 hours and not ask to log in again. Hopefully.
+
+Next up:
+* Making sure the reports display all values and photos (a lot of the limits does not show currently)
+* Getting the app approved for the Apple app store
+* Method to create blank site visit (for chemical orders or adhoc reports)
+* Method to reschedule current, past or future site visit.
+* Adhoc template
+* Chemical Delivery Reports
+
 ***
 
-## <img src = "https://img.shields.io/badge/v0.2.05-15 October 2024-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.2.05-15 October 2024-blue?style=plastic"/>
 * Introduced better versioning to test updates before release.
 * `CT Service`, `CT Inspection` and `Closed Loops` are working well. `Boilers` still need testing, sometimes the data dissapears and I don't know why yet.
 * Version number at the top of the screen (v0.2.05) will stay the same until a new version goes out on TestFlight. Added a rev number that will increment with each small update I push through, so if you have any issues with the app, please let me know which rev version displays.
