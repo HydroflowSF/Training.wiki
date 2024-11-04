@@ -1,6 +1,6 @@
 [iOS Version](https://beta.itunes.apple.com/v1/app/6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
-## <img src = "https://img.shields.io/badge/v0.3.00-1 November 2024-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.01-1 November 2024-brightgreen?style=plastic"/>
 * Fixed boilers and general inhibitor data dissapearing act.
 * Green tick button now marks all jobs on that site as completed and submits it. Confirmation is asked.
 * Set point settings rolled out to all other forms
