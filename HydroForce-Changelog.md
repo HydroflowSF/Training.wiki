@@ -1,7 +1,7 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
 ## <img src = "https://img.shields.io/badge/v0.3.01r03-12 November 2024-brightgreen?style=plastic"/>
-* Now available in the Apple app store!
+* Now available in the Apple app store! Use the link above, won't find it by searching
 * Added options to add chemicals to a system under settings. **NOTE!** you have to go back and refresh the visit before the chemical changes will take effect.
 
 ***
