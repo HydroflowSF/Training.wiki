@@ -1,12 +1,25 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
+## <img src = "https://img.shields.io/badge/v0.3.01r04-12 November 2024-brightgreen?style=plastic"/>
+Thank you for everyone that sent me emails about the Chemical Levels bugs the last few days!
+* Fixed the Chemical Levels issues
+  * Adding a new Chemical shouldn't create multiple new ones anymore.
+  * Removing a Chemical removes it from the current Job, and will not be generated on the next, unless you somehow already generated it.
+  * Adding a new Chemical should auto refresh the relevant sections.
+  * Chemicals should show correctly on all reports now.
+  * Chemical Requests works again.
+  * Chemicals sorted by name, sorting by drum location is not yet possible (but can work on it if needed).
+* A lot of work has gone into handling all bugs and errors as they appear, but for any issues, please let me know. We want this BETTER than before, merely working is not enough!
+* If no new bugs appear during this update, I just need to add Delivery Dockets, then I can disable Youreka for all new jobs.
 
-## <img src = "https://img.shields.io/badge/v0.3.01r03-12 November 2024-brightgreen?style=plastic"/>
+***
+
+## <img src = "https://img.shields.io/badge/v0.3.01r03-12 November 2024-blue?style=plastic"/>
 * Now available in the Apple app store! Use the link above, won't find it by searching
 * Added options to add chemicals to a system under settings. **NOTE!** you have to go back and refresh the visit before the chemical changes will take effect.
 
 ***
 
-## <img src = "https://img.shields.io/badge/v0.3.01r01-1 November 2024-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.01r01-1 November 2024-blue?style=plastic"/>
 * Fixed boilers and general inhibitor data dissapearing act.
 * Green tick button now marks all jobs on that site as completed and submits it. Confirmation is asked.
 * Set point settings rolled out to all other forms
