@@ -10,7 +10,8 @@ Thank you for everyone that sent me emails about the Chemical Levels bugs the la
   * Chemicals sorted by name, sorting by drum location is not yet possible (but can work on it if needed).
 * A lot of work has gone into handling all bugs and errors as they appear, but for any issues, please let me know. We want this BETTER than before, merely working is not enough!
 * If no new bugs appear during this update, I just need to add Delivery Dockets, then I can disable Youreka for all new jobs.
-
+* Added Coupons to Closed Loops
+* Added a few more questions specifically for Form3 sites
 ***
 
 ## <img src = "https://img.shields.io/badge/v0.3.01r03-12 November 2024-blue?style=plastic"/>
