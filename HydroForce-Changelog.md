@@ -1,11 +1,11 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
 ## <img src = "https://img.shields.io/badge/v0.3.02r00-26 November 2024-brightgreen?style=plastic"/>
-* Delivery Dockets added
-* Photos taken in app will now show on reports. Irritatingly portrait mode photos turn counter clockwise *sometimes*
-* No new fixes to Chemicals, need to spend more time figuring out exactly what's still wrong there.
-* Small login bugs squished 
-* Improved settings carrying over from visit to visit. Settings should also carry over from Services to Inspections
+* Delivery Dockets added.
+* Photos taken in app will now show on reports. Irritatingly portrait mode photos turn counter clockwise *sometimes*.
+* After adding a chemical the screen refreshes. Irritating, but that fixes the biggest issue for now it seems.
+* Small login bugs squished.
+* Improved settings carrying over from visit to visit. Settings should also carry over from Services to Inspections.
 
 ## <img src = "https://img.shields.io/badge/v0.3.01r04-12 November 2024-blue?style=plastic"/>
 Thank you for everyone that sent me emails about the Chemical Levels bugs the last few days!
