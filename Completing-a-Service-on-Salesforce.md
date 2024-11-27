@@ -1,4 +1,4 @@
-Company policy is to complete services whilst on site, preferably using the HydroForce app. //Link to instructions
+Company policy is to complete services whilst on site, preferably using the [HydroForce](https://github.com/HydroflowSF/Training/wiki/HydroForce) app. 
 
 However, if you need to make any changes or add additional details, go to the `Site Visit` page and one by one open the `Jobs`
 
