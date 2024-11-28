@@ -6,7 +6,10 @@ You cannot search for the app in the Play/App stores, so use these links
 >Android users: It will ask you permission to install from Unknown Sources. You will have to grant this permission.
 
 >[!IMPORTANT]
->After installing, leave open for a minute, then force close the app. Repeat if neccesary. The latest updates should now load automatically. If you have v0.3.01 rev 1 or rev 2, make sure it updates before trying the app!
+>Apple users: After installing, leave open for a minute, then force close the app. Repeat if neccesary. The latest updates should now load automatically. If you have v0.3.01 make sure it updates before trying the app!
+
+>[!NOTE]
+>Delivery Dockets supports signatures, but the update that enables it is stuck in Apple Review. If the app tells you “Signature Capture not available”, hang tight, the update is on its way
 
 ## General
 On this page make sure to log in. You'll have to use your authenticator too.
