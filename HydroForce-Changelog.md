@@ -1,6 +1,18 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
-## <img src = "https://img.shields.io/badge/v0.3.02r00-26 November 2024-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.04r06-03 December 2024-brightgreen?style=plastic"/>
+Fixes:
+* Sample codes and sampling instructions shows now
+* Other sample field, also showing now
+* Fixed some data dissapearing if you went out of a visit and came back in
+* Chemical Levels fixed to only show current job's
+
+New Features:
+* Added Image upload next to Camera Button
+* Added a message to show Chemicals, Other tests or Inhibitors needs to be added in Settings
+* Added option to mark chemical as non-billable or change refill size on adding new chemical. Previously added chemical will have to be changed by CS.
+
+## <img src = "https://img.shields.io/badge/v0.3.02r00-26 November 2024-blue?style=plastic"/>
 * Delivery Dockets added.
 * Photos taken in app will now show on reports. Irritatingly portrait mode photos turn counter clockwise *sometimes*.
 * After adding a chemical the screen refreshes. Irritating, but that fixes the biggest issue for now it seems.
