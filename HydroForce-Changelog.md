@@ -1,6 +1,6 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
-## <img src = "https://img.shields.io/badge/v0.3.04r06-03 December 2024-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.04r07-03 December 2024-brightgreen?style=plastic"/>
 Fixes:
 * Sample codes and sampling instructions shows now
 * Other sample field, also showing now
