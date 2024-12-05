@@ -1,4 +1,14 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
+## <img src = "https://img.shields.io/badge/v0.3.04r08-05 December 2024-brightgreen?style=plastic"/>
+Fixes:
+* Fixed refresh button to only refresh if data submitted online succesfully to avoid losing data.
+* Chemicals only show once on the delivery request/docket screen, unless both billable and non-billable are present
+* Requested/Delivered chemicals will stay on screen and show that it was sent.
+* Sorted Chemical list numerically.
+* Fixed an issue that caused chemicals to display wrong on the internal order form.
+* Improved carry over function to ensure quality checks carry over to the next service, as a tower's quality doesn't drastically change week on week normally.
+
+New Features:
 
 ## <img src = "https://img.shields.io/badge/v0.3.04r07-03 December 2024-brightgreen?style=plastic"/>
 Fixes:
