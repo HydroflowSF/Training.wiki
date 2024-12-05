@@ -7,6 +7,7 @@ Fixes:
 * Sorted Chemical list numerically.
 * Fixed an issue that caused chemicals to display wrong on the internal order form.
 * Improved carry over function to ensure quality checks carry over to the next service, as a tower's quality doesn't drastically change week on week normally.
+* Adjusted some wording to make the function more clear
 
 New Features:
 
