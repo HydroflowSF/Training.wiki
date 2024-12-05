@@ -9,8 +9,6 @@ Fixes:
 * Improved carry over function to ensure quality checks carry over to the next service, as a tower's quality doesn't drastically change week on week normally.
 * Adjusted some wording to make the function more clear
 
-New Features:
-
 ## <img src = "https://img.shields.io/badge/v0.3.04r07-03 December 2024-brightgreen?style=plastic"/>
 Fixes:
 * Sample codes and sampling instructions shows now
