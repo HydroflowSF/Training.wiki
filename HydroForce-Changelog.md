@@ -1,6 +1,11 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 ## <img src = "https://img.shields.io/badge/v0.3.04r08-05 December 2024-brightgreen?style=plastic"/>
 Fixes:
+* Fixed refresh button not refreshing for a new day
+* Fixed Signature Capture on Delivery Dockets not being available even when it is.
+
+## <img src = "https://img.shields.io/badge/v0.3.04r08-05 December 2024-brightgreen?style=plastic"/>
+Fixes:
 * Fixed refresh button to only refresh if data submitted online succesfully to avoid losing data.
 * Chemicals only show once on the delivery request/docket screen, unless both billable and non-billable are present
 * Requested/Delivered chemicals will stay on screen and show that it was sent.
@@ -9,7 +14,7 @@ Fixes:
 * Improved carry over function to ensure quality checks carry over to the next service, as a tower's quality doesn't drastically change week on week normally.
 * Adjusted some wording to make the function more clear
 
-## <img src = "https://img.shields.io/badge/v0.3.04r07-03 December 2024-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.04r07-03 December 2024-blue?style=plastic"/>
 Fixes:
 * Sample codes and sampling instructions shows now
 * Other sample field, also showing now
