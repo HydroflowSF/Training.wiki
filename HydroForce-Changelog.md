@@ -1,10 +1,15 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
-## <img src = "https://img.shields.io/badge/v0.3.04r10-09 December 2024-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.04r16-24 December 2024-brightgreen?style=plastic"/>
+* Progress - Automatic offline mode is improving, but not there yet
+* Fixed - checkboxes on cleans are all working now
+* Fixed - added Sulphite and Temperature min/max settings
+
+## <img src = "https://img.shields.io/badge/v0.3.04r10-09 December 2024-blue?style=plastic"/>
 Fixes:
 * Fixed refresh button not refreshing for a new day
 * Fixed Signature Capture on Delivery Dockets not being available even when it is.
 
-## <img src = "https://img.shields.io/badge/v0.3.04r08-05 December 2024-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.04r08-05 December 2024-blue?style=plastic"/>
 Fixes:
 * Fixed refresh button to only refresh if data submitted online succesfully to avoid losing data.
 * Chemicals only show once on the delivery request/docket screen, unless both billable and non-billable are present
