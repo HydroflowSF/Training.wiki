@@ -4,7 +4,8 @@ New pages added as I have time, if you have a specific requirement, <a href="mai
 
 ### Onboarding
 * [Calendar Setup](https://github.com/HydroflowSF/Training/wiki/Calendar#first-use)
-* [Youreka](https://github.com/HydroflowSF/Training/wiki/App-Setup#youreka)
+* ~[Youreka](https://github.com/HydroflowSF/Training/wiki/App-Setup#youreka)~
+* [HydroForce](https://github.com/HydroflowSF/Training/wiki/HydroForce)
 * [Email Signatures](https://github.com/HydroflowSF/Training/wiki/Email-Signature)
 * [Microsoft Authenticator](https://github.com/HydroflowSF/Training/wiki/Microsoft-Authenticator)
 
