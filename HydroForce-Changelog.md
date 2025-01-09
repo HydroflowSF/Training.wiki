@@ -1,5 +1,14 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
-## <img src = "https://img.shields.io/badge/v0.3.04r16-24 December 2024-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.04r25-09 January 2025-brightgreen?style=plastic"/>
+* Added UpNext page to show whats happening this week
+* Added Coupon types to the Coupon job
+
+## <img src = "https://img.shields.io/badge/v0.3.04r24-08 January 2025-brightgreen?style=plastic"/>
+* Added CreateVisit page - Only used to create a dummy visit for Chemical Request / DD
+* Added Neutralised TDS to the Other Tests
+* Fixed - Chemical Levels should now load and save better
+
+## <img src = "https://img.shields.io/badge/v0.3.04r16-24 December 2024-blue?style=plastic"/>
 * Progress - Automatic offline mode is improving, but not there yet
 * Fixed - checkboxes on cleans are all working now
 * Fixed - added Sulphite and Temperature min/max settings
