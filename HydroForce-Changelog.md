@@ -1,10 +1,13 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 ## <img src = "https://img.shields.io/badge/v0.3.04r28-16 January 2025-brightgreen?style=plastic"/>
-* Fixed - Random crash when marking a boiler as offline
-* Fixed - Disinfection page labled TDS instead of FAO
-* Improve - Chemical Request/Delivery now shows drum size options too
-* Improve - Deduplication in Chemical Request / Delivery
-* Improve - Sorted UpNext page better, and added sampling jobs to it
+Fixes:
+* Random crash when marking a boiler as offline
+* Disinfection page labled TDS instead of FAO
+
+Improvements:
+* Chemical Request/Delivery now shows drum size options too
+* Deduplication in Chemical Request / Delivery
+* Sorted UpNext page better, and added sampling jobs to it
  
 ## <img src = "https://img.shields.io/badge/v0.3.04r26-10 January 2025-brightgreen?style=plastic"/>
 * Added UpNext page to show whats happening this week
