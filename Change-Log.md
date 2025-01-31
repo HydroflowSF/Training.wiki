@@ -1,3 +1,5 @@
+## January 2025
+31<sup>st</st> - <img src = "https://img.shields.io/badge/Bugfix-ReportSending-purple?style=plastic"/> Ignores signature images and only sends out pdf files
 ## June 2024
 * 3<sup>rd</sup> - <img src = "https://img.shields.io/badge/Feature-Hygiene-brightgreen?style=plastic"/> Forms for Hygiene created, ready for Beta testing
 ## May 2024
