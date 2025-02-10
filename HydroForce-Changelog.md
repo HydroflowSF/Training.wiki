@@ -1,5 +1,22 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
-## <img src = "https://img.shields.io/badge/v0.3.04r28-16 January 2025-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.04r36-10 February 2025-brightgreen?style=plastic"/>
+In Progress:
+* Trade Waste
+* Filters
+* Adhoc
+
+Fixes:
+* Fixed issue in Chemicals not updating when users update the Chemical Level
+* Rate limit syncing to improve data retention
+* setChecked fixed again to ensure form doesn't crash when marked offline
+
+Improvements:
+* Added Error reporting screen
+* Improved offline data saving/syncing
+* Added general comments section to Delivery Requests
+* Extended UpNext to show more data, including This Week, Next Week, This Month
+
+## <img src = "https://img.shields.io/badge/v0.3.04r28-16 January 2025-blue?style=plastic"/>
 Fixes:
 * Random crash when marking a boiler as offline
 * Disinfection page labled TDS instead of FAO
@@ -9,7 +26,7 @@ Improvements:
 * Deduplication in Chemical Request / Delivery
 * Sorted UpNext page better, and added sampling jobs to it
  
-## <img src = "https://img.shields.io/badge/v0.3.04r26-10 January 2025-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.04r26-10 January 2025-blue?style=plastic"/>
 * Added UpNext page to show whats happening this week
 * Added Coupon types to the Coupon job
 
