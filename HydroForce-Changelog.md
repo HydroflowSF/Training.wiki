@@ -1,5 +1,17 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
-## <img src = "https://img.shields.io/badge/v0.3.04r36-10 February 2025-brightgreen?style=plastic"/>
+
+## <img src = "https://img.shields.io/badge/v0.3.04r38-20 February 2025-brightgreen?style=plastic"/>
+Major changes made to syncing
+* Instead of bulk syncing, each job is synced separately
+* Each job is then also downloaded again to check sync was successful
+* Increases processing time a little bit, but worth it
+
+Other Improvements
+* Up Next page now has a Sample Only mode
+* Unsynced jobs show at top of screen. Id's only, will add names if needed, but this the Id's are for development purposes
+* Redesigned Disinfection time selector to work on both Android and iOS
+
+## <img src = "https://img.shields.io/badge/v0.3.04r36-10 February 2025-blue?style=plastic"/>
 In Progress:
 * Trade Waste
 * Filters
