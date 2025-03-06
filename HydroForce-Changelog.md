@@ -1,6 +1,18 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
-## <img src = "https://img.shields.io/badge/v0.3.04r38-20 February 2025-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.04r45-06 March 2025-brightgreen?style=plastic"/>
+We are approaching a stable version
+Improvments
+* Update check feature moved to its own button
+* HydroForce version that submits a job will now be displayed on Salesforce (for error tracking) 
+
+Fixes
+* First refresh of the day shouldn't require a hard refresh anymore
+* Y/N hardness had a weird bug causing crashes
+* Mark as Comleted now submits the job too
+* Chemical levels sometimes didn't want to save as synced, so kept trying to sync
+
+## <img src = "https://img.shields.io/badge/v0.3.04r38-20 February 2025-blue?style=plastic"/>
 Major changes made to syncing
 * Instead of bulk syncing, each job is synced separately
 * Each job is then also downloaded again to check sync was successful
