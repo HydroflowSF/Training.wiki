@@ -2,7 +2,8 @@
 
 ## <img src = "https://img.shields.io/badge/v0.3.04r45-06 March 2025-brightgreen?style=plastic"/>
 We are approaching a stable version
-Improvments
+
+Improvements
 * Update check feature moved to its own button
 * HydroForce version that submits a job will now be displayed on Salesforce (for error tracking) 
 
