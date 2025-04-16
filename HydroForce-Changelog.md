@@ -1,6 +1,26 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
-## <img src = "https://img.shields.io/badge/v0.3.04r45-06 March 2025-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.3.04r55-16 April 2025-brightgreen?style=plastic"/>
+Fixes
+* Photo uploading - potentially still in progress
+* Previous values should show again
+* Mark Completed loop fixed
+* Recommendations not able to be deleted bug fixed
+* Previous water meter readings added back in
+* Fixed various small bugs that produced warnings instead of failure.
+
+Improvements
+* Chemical Requests now creates its own job to work off of
+* Chemical Requests has a 1 minute delay before they send to ensure all data is updated first
+* Inhibitors, Other tests, Coupons etc now reads previous data in a better way, carrying it over better
+
+WIP
+* Trade Waste forms in testing
+* Working on Filter forms
+* Working on internal checklists (vehicle checks, Test & Tag, calibrations etc)
+
+
+## <img src = "https://img.shields.io/badge/v0.3.04r45-06 March 2025-blue?style=plastic"/>
 We are approaching a stable version
 
 Improvements
