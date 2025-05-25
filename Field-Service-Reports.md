@@ -23,9 +23,11 @@ To create a Field Service Report (FSR), do the following in [HydroForce](#HydroF
 >This will generate a report that will be sent to the customer. Invoicing will not receive this report yet, you will need to download the report and send it to @invoicing if needed.
 
 ## Salesforce
-1. Create a `Site Visit`. Go to `Add Jobs` and select `Field Service Report`.
+1. Create a `Site Visit`. Go to `Add Jobs` and select `Field Service Report`. 
 <img src="https://github.com/user-attachments/assets/b6bf2595-62a4-4a97-8c3d-5c16f713311a" height="100">
 
+>[!Warning]
+>Do not reuse any other Site Visit!
 
 2. Fill in all fields. Pay attention to the Customer Reference / PO and Quote # fields, as it cannot be invoiced without these
 <img src="https://github.com/user-attachments/assets/95202b69-d0db-4c5b-a919-c6832eafe8f3" height="250">
