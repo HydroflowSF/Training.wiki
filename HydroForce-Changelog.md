@@ -1,6 +1,35 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
-## <img src = "https://img.shields.io/badge/v0.3.04r55-16 April 2025-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.5.1r1-30 May 2025-brightgreen?style=plastic"/>
+Fixes
+* Improved photo uploading
+* FSR, DR, DD issues
+* General bug fixes
+
+New
+* IBC Manager
+* Create Visit now uses an autocomplete
+
+## <img src = "https://img.shields.io/badge/v0.3.04r57-12 May 2025-blue?style=plastic"/>
+Fixes
+* Improved photo uploading
+
+New
+* Date changer - to complete reports on previous dates
+* kg as a unit for chemicals on DR/DD
+
+## <img src = "https://img.shields.io/badge/v0.3.04r56-8 May 2025-blue?style=plastic"/>
+Fixes
+* Improved photo uploading
+
+Improvements
+* Improved handling of last visit data
+* Added suggested comments
+
+New
+* FSR
+
+## <img src = "https://img.shields.io/badge/v0.3.04r55-16 April 2025-blue?style=plastic"/>
 Fixes
 * Photo uploading - potentially still in progress
 * Previous values should show again
