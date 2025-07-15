@@ -1,6 +1,15 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
-## <img src = "https://img.shields.io/badge/v0.5.2r6-04 July 2025-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.5.2r12-15 July 2025-brightgreen?style=plastic"/>
+Fixes
+* Fixed safe viewing areas on screen
+* Fixed FSR's being scheduled without a date
+* Improved offline handling (when no connection available, but still in online mode)
+
+Added
+* Offline mode - When offline, DR, DD, FSR doesn't work
+
+## <img src = "https://img.shields.io/badge/v0.5.2r6-04 July 2025-blue?style=plastic"/>
 Fixes
 * Fixed FSR, DR, DD not being able to save
 * Updated camera's core code
@@ -9,7 +18,7 @@ Added
 * IBC Manager ready for trial
 * Added photo and signature requirements to IBC transfers
 
-## <img src = "https://img.shields.io/badge/v0.5.2r5-01 July 2025-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.5.2r5-01 July 2025-blue?style=plastic"/>
 v0.5.1 broke navigation due to framework update. Android app completely broke. Lots of back end changes made to get it back to working order.
 
 ## <img src = "https://img.shields.io/badge/v0.5.1r1-30 May 2025-red?style=plastic"/>
