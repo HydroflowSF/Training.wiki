@@ -9,6 +9,20 @@ New pages added as I have time, if you have a specific requirement, <a href="mai
 * [Email Signatures](https://github.com/HydroflowSF/Training/wiki/Email-Signature)
 * [Microsoft Authenticator](https://github.com/HydroflowSF/Training/wiki/Microsoft-Authenticator)
 
+### Handy Reports
+> ### Account Managers
+> * [Expired Service Agreements](https://hydroflow.lightning.force.com/lightning/r/Report/00OMp000003R4XFMA0/view?queryScope=userFolders)
+> * [Overdue Reports Individual](https://hydroflow.lightning.force.com/lightning/r/Report/00OMp0000027JZRMA2/view?queryScope=userFolders)
+
+> ### Area Managers / Admin
+> * [Expired Service Agreements: National](https://hydroflow.lightning.force.com/lightning/r/Report/00OMp000003R50HMAS/view?queryScope=userFolders)
+> * [Account Split](https://hydroflow.lightning.force.com/lightning/r/Report/00OI8000000Jh48MAC/view?queryScope=userFolders)
+> * [Cooling Towers no CTS (Vic)](https://hydroflow.lightning.force.com/lightning/r/Report/00OI8000000JrdXMAS/view?queryScope=userFolders)
+> * [Overdue Reports](https://hydroflow.lightning.force.com/lightning/r/Folder/00lMp000000n1SnIAI/view?queryScope=userFolders)
+> * [Telstra Account Owners](https://hydroflow.lightning.force.com/lightning/r/Report/00OI8000000JOJOMA4/view?queryScope=userFolders)
+> * [Form 3's due](https://hydroflow.lightning.force.com/lightning/r/Report/00OMp000002zmHtMAI/view?queryScope=userFolders)
+
+
 ### Scheduling
 * [Calendar](https://github.com/HydroflowSF/Training/wiki/Calendar): General Use, Planning, Creating Site Visits, Place Holders and Colour Coding
 * [Restore Deleted Content](https://github.com/HydroflowSF/Training/wiki/Restore-Deleted-Content): Enabling the recycle bin and how to restore content
