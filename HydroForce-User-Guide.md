@@ -3,6 +3,12 @@
 ## Overview
 HydroForce is an offline-capable field service companion for scheduling site visits, completing service jobs, managing chemical logistics, and syncing results back to Salesforce. This guide summarizes the current features and how to use them in the mobile app.
 
+## Download
+You cannot search for the app in the Play/App stores, so use these links
+[iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW) | [Changelog](https://github.com/HydroflowSF/Training/wiki/HydroForce-Changelog)
+>[!NOTE] 
+>Android users: It will ask you permission to install from Unknown Sources. You will have to grant this permission.
+
 ## Getting Started
 - **Sign in:** Use the Salesforce login prompt the first time you open the app or via **Menu → Log In**. If you lose your session, choose **Force Token Refresh** or log back in.
 - **Update the app:** Tap **Menu → Check for Updates** to pull over-the-air updates when you have connectivity.
