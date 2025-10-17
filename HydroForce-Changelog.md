@@ -1,6 +1,10 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
-## <img src = "https://img.shields.io/badge/v0.5.2r12-15 July 2025-brightgreen?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.6.0r01-17 October 2025-blue?style=plastic"/>
+Fixes
+* So many!
+
+## <img src = "https://img.shields.io/badge/v0.5.2r12-15 July 2025-blue?style=plastic"/>
 Fixes
 * Fixed safe viewing areas on screen
 * Fixed FSR's being scheduled without a date
