@@ -1,6 +1,6 @@
 [iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW)
 
-## <img src = "https://img.shields.io/badge/v0.6.0r01-17 October 2025-blue?style=plastic"/>
+## <img src = "https://img.shields.io/badge/v0.6.0r01-17 October 2025-brightgreen?style=plastic"/>
 Fixes
 * So many!
 
