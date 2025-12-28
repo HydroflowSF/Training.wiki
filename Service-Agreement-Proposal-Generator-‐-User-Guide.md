@@ -1,5 +1,3 @@
-# Service Agreement Proposal Generator - User Guide
-
 This guide explains how to use the Service Agreement Proposal Generator to create, manage, and send service proposals to customers.
 
 ## Accessing the Proposal Generator
