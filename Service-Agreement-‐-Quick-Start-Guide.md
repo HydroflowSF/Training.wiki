@@ -1,5 +1,3 @@
-# Service Agreement - Quick Start Guide
-
 A quick reference for creating service proposals in Salesforce.
 
 ---
@@ -69,4 +67,4 @@ A quick reference for creating service proposals in Salesforce.
 
 ---
 
-For detailed instructions, see the full [User Guide](ServiceAgreementUserGuide.md).
+For detailed instructions, see the full [User Guide](Service-Agreement-Proposal-Generator-‐-User-Guide)
