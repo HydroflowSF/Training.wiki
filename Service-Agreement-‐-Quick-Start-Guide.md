@@ -23,11 +23,15 @@ A quick reference for creating service proposals in Salesforce.
 - Select lab for sampling services
 
 > **Tip:** Service duration (minutes) and chemical quantities (pails/drums) are prefilled. Review and adjust as needed.
+
 > **Tip:** Chemical pricing works on a tiered scale. (1 - 4, 5 - 15, 16+)
 
 ### Step 2: Pricing
 - Review the pricing breakdown
 - Request discounts if needed (automatically sent to Peter Pachacz for approval)
+- Discounts of less than 5% of the contract value will be auto approved
+- Auto Approved discounts require a refresh of the page before they become active
+- You will be notified once a Discount Request has been approved
 
 ### Step 3: Terms
 - Set service start date
