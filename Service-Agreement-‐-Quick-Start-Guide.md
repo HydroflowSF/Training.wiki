@@ -6,7 +6,7 @@ A quick reference for creating service proposals in Salesforce.
 
 1. Open an **Account** record
 2. Click the **Service Agreement** tab
-3. Select a proposal type (General, Corporate, Engineering, or Quick)
+3. Select a proposal type (General, ~~Corporate, Engineering, or Quick~~)
 4. Click **Create New Proposal**
 
 ---
@@ -18,23 +18,24 @@ A quick reference for creating service proposals in Salesforce.
 - Or resume an existing draft
 
 ### Step 1: Services
-- Select services by system type (Cooling Towers, Boilers, etc.)
+- Fill in each system type tab (Cooling Towers, Boilers, etc.)
 - Toggle chemicals and adjust quantities
 - Select lab for sampling services
 
-> **Tip:** Service duration and chemical quantities are prefilled. Review and adjust as needed.
+> **Tip:** Service duration (minutes) and chemical quantities (pails/drums) are prefilled. Review and adjust as needed.
+> **Tip:** Chemical pricing works on a tiered scale. (1 - 4, 5 - 15, 16+)
 
 ### Step 2: Pricing
 - Review the pricing breakdown
-- Request discounts if needed (sent to Peter Pachacz for approval)
+- Request discounts if needed (automatically sent to Peter Pachacz for approval)
 
 ### Step 3: Terms
 - Set service start date
 - Choose contract duration (1-5 years)
-- Confirm Terms & Conditions
+- Confirm Terms & Conditions (Change requests to the standard T's & C's has not been implemented yet, future implementation)
 
 ### Step 4: Email
-- Customize recipient, subject, and body
+- Customize recipient, subject, and body (don't change the email address, currently it will create havoc, fix coming soon)
 - Use merge fields for dynamic content
 
 ### Step 5: Review
