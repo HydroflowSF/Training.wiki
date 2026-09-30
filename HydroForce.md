@@ -1,7 +1,7 @@
 
 ## Download
 You cannot search for the app in the Play/App stores, so use these links
-[iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/EqOewVISlH9IpMtqCo-Rh1UBPM_nbKkp3u96kcyH4rafFg?e=B2xTFW) | [Changelog](https://github.com/HydroflowSF/Training/wiki/HydroForce-Changelog)
+[iOS Version](https://apps.apple.com/app/id6670230564) | [Android Version](https://hydroflowiius-my.sharepoint.com/:f:/g/personal/cswart_hydroflow_com_au/IgCjnsFSEpR_SKTLagqPkYdVAUD9_gyOtnsqyZCRvQkt_cE?e=EGM73b) | [Changelog](https://github.com/HydroflowSF/Training/wiki/HydroForce-Changelog)
 >[!NOTE] 
 >Android users: It will ask you permission to install from Unknown Sources. You will have to grant this permission.
 
